@@ -1,0 +1,335 @@
+:root {
+  --ff: "Plus Jakarta Sans", sans-serif;
+  --fw-500: 500;
+  --fw-700: 700;
+  --fs-base: 16px;
+
+  --min-width: 320px;
+  --max-width: 1440px;
+
+  --white:hsl(0, 0%, 100%); 
+  --netural-col-100:hsl(202, 86%, 94%);
+  --netural-col-200:hsla(61, 89%, 64%, 0.3);
+  --netural-col-300:hsl(203, 41%, 72%);
+  --netural-col-500:hsl(200, 26%, 54%);
+  --netural-col-700:hsl(200, 24%, 40%);
+  --netural-col-900:hsl(202, 55%, 16%);
+
+  --accent-col-lime:hsl(61, 70%, 52%);
+  --accent-col-red:hsl(4, 70%, 50%);
+
+  --unit-width: 60px;
+  --sub-unit-width: 30px;
+
+  --valid-borders: var(--netural-col-300);
+  --invalid-borders: var(--netural-col-300);
+}
+
+html, body {
+  margin: 0px;
+}
+
+body {
+  background-color: var(--netural-col-100);
+  font-family: var(--ff);
+  font-size: var(--fs-base);
+  min-width: var(--min-width);
+  max-width: var(--max-width);
+}
+
+input, label {
+  font-family: inherit;
+}
+
+label {
+  font-size: 0.8rem;
+}
+
+
+.wrapper {
+  margin: 1rem;
+}
+
+.outer-wrapper {
+  background-color: var(--white);
+  border-radius: 20px;
+  display: grid;
+  grid-template-columns: repeat( auto-fit, minmax(min(calc(320px), 100%), 1fr));
+  overflow: clip;
+}
+
+.form-wrapper {
+  display: grid;
+  gap: 2rem;
+}
+
+.form-reset {
+  background-color: transparent;
+  border: none;
+  color: var(--netural-col-500);
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: var(--fw-500);
+  text-decoration: underline;
+}
+
+.inner-left ,.inner-right {
+  padding: 2.2rem;
+}
+
+.inner-right {
+  background-color: var(--netural-col-700);
+  border-radius: 0 0 0 70px;
+  color: var(--white);
+}
+
+@media screen and ( width < 673px) {
+  .inner-right {
+    border-radius: 0;
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-block-end: 1rem;
+}
+
+@media screen and ( width < 673px) {
+  .header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+.header h1 {
+  color: var(--netural-col-700);
+  font-size: 1.2rem;
+}
+
+.resultsshown {
+  /* display: none; */
+}
+.resultscomplete {
+  display: none;
+}
+
+.resultsshown h2 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.resultsshown p {
+  color: var(--netural-col-300);
+  display: grid;
+  font-size: 0.8rem;
+  font-weight: 500;
+  justify-content: center;
+  text-align: center;
+}
+
+.resultscomplete h2 {
+    margin-block: 0;
+}
+
+.resultscomplete > p {
+  color: var(--netural-col-300);
+  font-size: 0.9rem;
+  margin-bottom: 2.6em;
+}
+
+.rps-section {
+  background-color: var(--netural-col-900);
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.monthly-rp {
+  border-top: 4px solid var(--accent-col-lime);
+}
+
+.rps-section p {
+  color: var(--netural-col-300);
+  font-size: 0.7925rem;
+}
+
+.divide {
+  border: 1px solid var(--netural-col-700) ;
+  margin-block: 1rem 1.6rem;
+  margin-inline: auto;
+  width: 95%;
+}
+
+.monthlyrp-value {
+  color: var(--accent-col-lime);
+  font-size: clamp(2rem, 6vw, 2.6rem);
+  font-weight: var(--fw-700);
+}
+
+.totalrp-value {
+  font-size: 1.2rem;
+}
+
+
+/* Tidy this up */
+.form-grp:nth-child(1) input {
+  border-radius: 0 3px 3px 0;
+}
+
+.form-grp input, .radio {
+  border: 1px solid var(--netural-col-700);
+  border-radius: 3px 0 0 3px;
+}
+
+.form-grp input{
+  border: none;
+}
+
+/* End Tidy */
+
+.form-sub-grp, .form-grp {
+  color: var(--netural-col-700);
+  display: grid;
+  align-items: start;
+  font-weight: 900;
+  justify-content:stretch;
+  gap: 0.4rem;
+}
+
+.form-grp:nth-child(2) {
+  display: grid;
+  grid-template-columns: repeat( auto-fit, minmax(min(calc(160px), 100%), 1fr));
+  gap: 2rem;
+}
+
+.input-grp{
+  align-items: center;
+  background-color: var(--netural-col-100);
+  border: 1px solid var(--netural-col-300);
+  border-radius: 3px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.opts-repayment, .opts-inttype {
+  width: 0px;
+  overflow: clip;
+  position: absolute;
+}
+
+/* Radio Buttons */
+.payment-type, .interest-type {
+  align-items: center;
+  border: 1px solid var(--netural-col-300);
+  border-radius: 3px;
+  padding: 0.5rem;
+  display: flex;
+}
+
+.payment-type::before, .interest-type::before  {
+  background-color: transparent;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  content: "";
+  display: flex;
+  height: 4px;
+  margin-inline: 10px 15px;
+  outline: 2px solid var(--netural-col-300);
+  outline-offset: 2px;
+  position: relative;
+  width: 4px;
+}
+
+.opts-repayment:checked + .payment-type {
+  background-color: var(--netural-col-200);
+  border: 1px solid var(--accent-col-lime);
+}
+
+.opts-inttype:checked + .interest-type {
+  background-color: var(--netural-col-200);
+  border: 1px solid var(--accent-col-lime);
+}
+
+.opts-repayment:checked + .payment-type::before {
+  background-color: var(--accent-col-lime);
+  outline: 2px solid var(--accent-col-lime);
+}
+
+.opts-inttype:checked + .interest-type::before {
+  background-color: var(--accent-col-lime);
+  outline: 2px solid var(--accent-col-lime);
+}
+
+/* Ends Radio Buttons */
+
+.mortgage-term, .mortgage-rate, .mortgage-value {
+  border: none;
+  color: var(--netural-col-900);
+  font-size: 0.9rem;
+  font-weight: 700;
+  outline: none;
+  padding: 0.5rem;
+  width: calc(100% - var(--sub-unit-width));
+}
+
+.currency, .rate {
+  width: var(--sub-unit-width);
+}
+
+.years {
+  width: var(--unit-width);
+}
+
+.years, .rate, .currency {
+  display: flex;
+  font-size: 0.8rem;
+  font-weight: var(--fw-700);
+  justify-content: center;
+}
+
+.btn {
+  align-items: center;
+  background-color: var(--accent-col-lime);
+  border: none;
+  border-radius: 10vw;
+  display: flex;
+  gap: 0.4rem;
+  padding: .5rem 1.4rem;
+  width: max-content;
+}
+
+.graphic {
+  display: block;
+  margin: 0 auto;
+  margin-block-start: 2rem;
+  width: 140px; 
+}
+
+.input-grp:has(input:user-invalid) .fieldref {
+  color: var(--white);
+}
+
+.input-grp:has(input:user-invalid) {
+  background-color: var(--accent-col-red);
+  border: 1px solid var(--accent-col-red);
+}
+
+.error {
+  color: var(--accent-col-red);
+  font-size: 0.8rem;
+}
+
+.error:empty {
+  visibility: hidden;
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
