@@ -316,11 +316,11 @@ label {
   border: 1px solid var(--accent-col-red);
 }
 
-.input-grp:has(input:focus) .fieldref {
+.input-grp:has(input:focus) .fieldref, .input-grp:has(input:focus-visible) .fieldref {
   color: var(--white);
 }
 
-.input-grp:has(input:focus) {
+.input-grp:has(input:focus), .input-grp:has(input:focus-visible) {
   background-color: var(--accent-col-lime);
   border: 1px solid var(--accent-col-lime);
 }
