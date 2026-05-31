@@ -28,14 +28,20 @@
 
 html, body {
   margin: 0px;
+  height: 100vh;
+  height: 100dvh;
 }
 
 body {
   background-color: var(--netural-col-100);
+  align-content: center;
   font-family: var(--ff);
   font-size: var(--fs-base);
-  min-width: var(--min-width);
-  max-width: var(--max-width);
+  padding: 1rem;
+}
+
+form {
+  width: 100%;
 }
 
 input, label {
@@ -46,16 +52,17 @@ label {
   font-size: 0.8rem;
 }
 
-
 .wrapper {
-  margin: 1rem;
+  min-width: var(--min-width);
+  max-width: var(--max-width);
+  margin-inline: auto;
 }
 
 .outer-wrapper {
   background-color: var(--white);
   border-radius: 20px;
   display: grid;
-  grid-template-columns: repeat( auto-fit, minmax(min(calc(320px), 100%), 1fr));
+  grid-template-columns: repeat( auto-fit, minmax(min(320px, 100%), 1fr));
   overflow: clip;
 }
 
@@ -200,7 +207,7 @@ label {
 
 .form-grp:nth-child(2) {
   display: grid;
-  grid-template-columns: repeat( auto-fit, minmax(min(calc(160px), 100%), 1fr));
+  grid-template-columns: repeat( auto-fit, minmax(min(160px, 100%), 1fr));
   gap: 2rem;
 }
 
