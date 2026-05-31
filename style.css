@@ -316,6 +316,15 @@ label {
   border: 1px solid var(--accent-col-red);
 }
 
+.input-grp:has(input:focus) .fieldref {
+  color: var(--white);
+}
+
+.input-grp:has(input:focus) {
+  background-color: var(--accent-col-lime);
+  border: 1px solid var(--accent-col-lime);
+}
+
 .error {
   color: var(--accent-col-red);
   font-size: 0.8rem;
