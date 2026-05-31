@@ -262,6 +262,10 @@ label {
   outline: 2px solid var(--accent-col-lime);
 }
 
+.radiopts:focus-visible {
+  outline: 1px solid var(--accent-col-lime);
+}
+
 /* Ends Radio Buttons */
 
 .mortgage-term, .mortgage-rate, .mortgage-value {
