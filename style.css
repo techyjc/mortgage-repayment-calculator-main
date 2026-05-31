@@ -16,6 +16,7 @@
   --netural-col-900:hsl(202, 55%, 16%);
 
   --accent-col-lime:hsl(61, 70%, 52%);
+  --accent-col-ltlime:hsl(61, 70%, 52%, 0.4);
   --accent-col-red:hsl(4, 70%, 50%);
 
   --unit-width: 60px;
@@ -253,12 +254,12 @@ label {
 }
 
 .opts-repayment:checked + .payment-type::before {
-  background-color: var(--accent-col-lime);
+  background-color: var(--accent-col-ltlime);
   outline: 2px solid var(--accent-col-lime);
 }
 
 .opts-inttype:checked + .interest-type::before {
-  background-color: var(--accent-col-lime);
+  background-color: var(--accent-col-ltlime);
   outline: 2px solid var(--accent-col-lime);
 }
 
@@ -321,11 +322,11 @@ label {
 }
 
 .input-grp:has(input:focus) .fieldref, .input-grp:has(input:focus-visible) .fieldref {
-  color: var(--white);
+  color: var(--netural-col-900);
 }
 
 .input-grp:has(input:focus), .input-grp:has(input:focus-visible) {
-  background-color: var(--accent-col-lime);
+  background-color: var(--accent-col-ltlime);
   border: 1px solid var(--accent-col-lime);
 }
 
